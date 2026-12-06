@@ -5,8 +5,8 @@ import sys
 import tempfile
 
 ENTRY = (
-    "Nobody actually likes IPAs; some people just built a whole personality "
-    "out of suffering through the first sip in public."
+    "AI coding agents didn't lower the bar for shipping code; "
+    "they just removed the last excuse for not reading it."
 )
 
 
